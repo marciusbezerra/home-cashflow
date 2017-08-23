@@ -1,6 +1,8 @@
 {
   "name": "HomeCashflow",
-  "app_id": "",
+  "app_id": "com.mcbfactory.homecashflow",
   "type": "ionic-angular",
-  "integrations": {}
+  "integrations": {
+    "cordova": {}
+  }
 }
