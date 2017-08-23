@@ -7,8 +7,13 @@ import { NavController } from 'ionic-angular';
 })
 export class HomePage {
 
-  constructor(public navCtrl: NavController) {
+  public nome: string = "Marcius Carneiro Bezerra";
 
+  constructor(public navCtrl: NavController) {
+  }
+
+  public getNome(): string {
+	return `Nome retornado por function: ${this.nome}`;
   }
 
 }
