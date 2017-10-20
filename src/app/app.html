@@ -1,10 +1,10 @@
-<ion-menu [content]="content">
+<ion-menu side="left" [content]="appContent">
 	<ion-content>
 		<ion-list>
-			<button ion-item (click)="openPage(home)" menuClose>Home</button>
-			<button ion-item (click)="openPage(contas)" menuClose>Contas</button>
+			<ion-item detail-none (click)="openPage(home)" menuClose>Home</ion-item>
+			<ion-item detail-none (click)="openPage(contas)" menuClose>Contas</ion-item>
 		</ion-list>
 	</ion-content>	
 </ion-menu>
 
-<ion-nav [root]="rootPage" #content></ion-nav>
+<ion-nav [root]="rootPage" #appContent></ion-nav>
